@@ -1,0 +1,61 @@
+venta_id,cliente_id,fecha,producto,cantidad,precio_unitario,total,ciudad
+1001,2014,2025-09-21,"Laptop 14""",3,374.88,1124.64,Valparaíso
+1002,2013,2025-09-24,Webcam HD,5,139.53,697.65,Antofagasta
+1003,2003,2025-09-02,"Laptop 14""",2,356.65,713.3,Rancagua
+1004,2071,2025-09-01,Mouse Inalámbrico,5,635.07,3175.35,Antofagasta
+1005,2035,2025-09-19,Disco SSD 1TB,1,1140.61,1140.61,Valparaíso
+1006,2054,2025-09-23,Teclado Mecánico,3,241.65,724.95,Temuco
+1007,2013,2025-09-11,"Laptop 14""",4,154.1,616.4,Temuco
+1008,2077,2025-09-12,Teclado Mecánico,1,1097.29,1097.29,Rancagua
+1009,2048,2025-09-04,"Laptop 14""",5,446.83,2234.15,La Serena
+1010,2046,2025-09-20,Auriculares,2,1059.8,2119.6,Santiago
+1011,2029,2025-09-22,Disco SSD 1TB,3,1477.97,4433.91,Temuco
+1012,2012,2025-09-08,"Monitor 24""",3,685.57,2056.71,Temuco
+1013,2020,2025-09-12,Teclado Mecánico,3,322.16,966.48,Concepción
+1014,2087,2025-09-23,Webcam HD,1,917.6,917.6,Valparaíso
+1015,2093,2025-09-18,Mouse Inalámbrico,2,698.76,1397.52,Concepción
+1016,2081,2025-09-30,Webcam HD,5,337.22,1686.1,Concepción
+1017,2098,2025-09-27,Disco SSD 1TB,1,351.27,351.27,Santiago
+1018,2040,2025-09-26,"Monitor 24""",3,108.61,325.83,Rancagua
+1019,2091,2025-09-29,Teclado Mecánico,2,986.59,1973.18,Antofagasta
+1020,2082,2025-09-29,"Monitor 24""",2,404.66,809.32,Valparaíso
+1021,2071,2025-09-24,Auriculares,3,1123.04,3369.12,Antofagasta
+1022,2074,2025-09-29,"Monitor 24""",3,336.78,1010.34,Valparaíso
+1023,2063,2025-09-17,"Laptop 14""",1,1293.03,1293.03,Valparaíso
+1024,2020,2025-09-21,Disco SSD 1TB,4,898.64,3594.56,Antofagasta
+1025,2076,2025-09-13,"Monitor 24""",5,384.6,1923.0,Rancagua
+1026,2001,2025-09-28,Webcam HD,1,1025.74,1025.74,Rancagua
+1027,2034,2025-09-25,Disco SSD 1TB,3,176.2,528.6,Antofagasta
+1028,2058,2025-09-06,"Laptop 14""",3,1458.1,4374.3,Temuco
+1029,2064,2025-09-06,"Laptop 14""",3,1264.08,3792.24,Rancagua
+1030,2025,2025-09-20,Mouse Inalámbrico,3,1146.13,3438.39,Rancagua
+1031,2099,2025-10-01,Auriculares,1,902.42,902.42,Antofagasta
+1032,2014,2025-09-01,Teclado Mecánico,3,366.77,1100.31,Valparaíso
+1033,2072,2025-09-29,"Laptop 14""",1,1100.53,1100.53,Temuco
+1034,2097,2025-09-03,Auriculares,2,201.29,402.58,Antofagasta
+1035,2070,2025-10-01,Mouse Inalámbrico,3,796.22,2388.66,Rancagua
+1036,2027,2025-09-14,Auriculares,2,1072.28,2144.56,Antofagasta
+1037,2083,2025-09-22,Teclado Mecánico,4,1350.41,5401.64,Antofagasta
+1038,2031,2025-09-04,Mouse Inalámbrico,1,513.74,513.74,Rancagua
+1039,2029,2025-09-18,Auriculares,2,20.7,41.4,La Serena
+1040,2007,2025-09-21,Mouse Inalámbrico,1,1359.07,1359.07,Temuco
+1041,2009,2025-09-11,Auriculares,2,424.92,849.84,Antofagasta
+1042,2069,2025-09-07,Mouse Inalámbrico,5,868.55,4342.75,Valparaíso
+1043,2060,2025-09-26,Disco SSD 1TB,4,293.7,1174.8,Santiago
+1044,2055,2025-09-22,Teclado Mecánico,4,622.53,2490.12,Temuco
+1045,2006,2025-09-24,Webcam HD,1,100.3,100.3,La Serena
+1046,2013,2025-09-11,Mouse Inalámbrico,2,293.4,586.8,Antofagasta
+1047,2054,2025-09-05,Mouse Inalámbrico,3,699.31,2097.93,Temuco
+1048,2009,2025-09-30,"Monitor 24""",5,155.87,779.35,La Serena
+1049,2001,2025-09-18,"Laptop 14""",2,257.79,515.58,Antofagasta
+1050,2027,2025-09-16,Disco SSD 1TB,4,1354.63,5418.52,Valparaíso
+1051,2000,2025-09-13,"Monitor 24""",3,1390.5,4171.5,Temuco
+1052,2036,2025-09-15,"Monitor 24""",5,996.18,4980.9,Antofagasta
+1053,2024,2025-09-05,Teclado Mecánico,2,1453.37,2906.74,Rancagua
+1054,2069,2025-09-24,"Laptop 14""",3,95.17,285.51,Rancagua
+1055,2064,2025-09-16,Disco SSD 1TB,5,244.56,1222.8,Rancagua
+1056,2023,2025-09-03,"Laptop 14""",5,111.25,556.25,Temuco
+1057,2051,2025-09-08,"Laptop 14""",5,376.85,1884.25,Rancagua
+1058,2079,2025-09-02,"Laptop 14""",4,989.48,3957.92,Rancagua
+1059,2040,2025-09-17,Teclado Mecánico,2,1007.88,2015.76,Concepción
+1060,2033,2025-09-08,"Monitor 24""",2,1010.81,2021.62,Concepción

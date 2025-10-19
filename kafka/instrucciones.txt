@@ -1,0 +1,50 @@
+Instrucciones para ejecutar Kafka, Zookeeper y los scripts en Python
+
+1. Levantar Zookeeper y Kafka
+Desde la carpeta donde está tu archivo docker-compose.yml, ejecuta:
+
+    docker compose up -d
+
+Esto iniciará los contenedores zookeeper y kafka.
+
+Para verificar que estén corriendo:
+    docker ps
+
+
+2. Crear el tema (topic) user-activity
+
+Entra al contenedor de Kafka:
+    docker exec -it kafka_mod8 bash
+
+Luego, dentro del contenedor:
+    /usr/bin/kafka-topics --bootstrap-server kafka:9092       --create --topic user-activity --partitions 1 --replication-factor 1
+
+Verifica que se haya creado correctamente:
+    /usr/bin/kafka-topics --bootstrap-server kafka:9092 --list
+
+
+3. Instalar la librería de Python para Kafka
+En tu entorno local (fuera del contenedor), instala el paquete:
+    pip install kafka-python
+
+
+4.  Crear el productor (producer.py)
+
+Ejecutar:
+    python producer.py
+
+Para detenerlo manualmente: Ctrl + C
+
+
+5.  Crear el consumidor (consumer.py)
+
+Ejecutar:
+    python consumer.py
+
+Detener con Ctrl + C
+
+
+6. Probar el sistema completo
+1. Abre una terminal y ejecuta python consumer.py
+2. Abre otra terminal y ejecuta python producer.py
+3. Verás los mensajes enviados por el productor aparecer en el consumidor.
